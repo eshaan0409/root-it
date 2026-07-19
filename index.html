@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root-It — Soil intelligence for everyone</title>
+<style>
+  :root{--bg:#0f1a14;--panel:#18261e;--panel2:#1f3327;--line:#2c4536;--green:#7CC576;--green-d:#4f9e57;--text:#e8f5e9;--muted:#9db8a6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  nav{display:flex;align-items:center;gap:10px;padding:20px 22px;max-width:1000px;margin:0 auto}
+  nav .name{font-size:22px;font-weight:800;color:var(--green)}
+  nav .name span{color:var(--text)}
+  nav .links{margin-left:auto;display:flex;gap:22px;font-size:14px}
+  nav .links a{color:var(--muted)} nav .links a:hover{color:var(--text)}
+
+  .hero{text-align:center;padding:70px 22px 60px}
+  .hero .icon{width:96px;height:96px;margin:0 auto 22px;display:block}
+  .hero h1{font-size:clamp(34px,6vw,58px);font-weight:800;letter-spacing:-1.5px;line-height:1.05}
+  .hero h1 .g{color:var(--green)}
+  .hero p{color:var(--muted);font-size:clamp(16px,2.5vw,20px);max-width:620px;margin:18px auto 30px}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{background:var(--green);color:#0f1a14;font-weight:700;padding:13px 24px;border-radius:12px;font-size:15px}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+
+  section{padding:54px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.5px;margin-bottom:10px}
+  .lead{color:var(--muted);max-width:640px;margin-bottom:28px}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card .n{width:34px;height:34px;border-radius:9px;background:var(--panel2);color:var(--green);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14px}
+  .stat{font-size:40px;font-weight:800;color:var(--green)}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+  @media(max-width:720px){.split{grid-template-columns:1fr}}
+  .panelbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+  ul.check{list-style:none;margin-top:10px}
+  ul.check li{padding:8px 0 8px 28px;position:relative;color:var(--muted)}
+  ul.check li:before{content:"";position:absolute;left:0;top:14px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+  .tagpill{display:inline-block;background:var(--panel2);border:1px solid var(--line);color:var(--muted);font-size:12px;padding:4px 11px;border-radius:20px;margin:0 6px 8px 0}
+  footer{border-top:1px solid var(--line);padding:30px 22px;text-align:center;color:var(--muted);font-size:13px}
+  .honest{background:var(--panel2);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--muted);font-size:14px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="name">Root<span>-It</span></div>
+  <div class="links">
+    <a href="#how">How it works</a>
+    <a href="#models">Models</a>
+    <a href="#science">The science</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <svg class="icon" viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="42" cy="42" r="42" fill="#18261e"/>
+    <path d="M42 16 C22 22 20 48 30 62 C46 56 60 40 58 18 C52 20 46 22 42 30 C42 30 42 22 42 16 Z" fill="#7CC576"/>
+    <path d="M34 58 C40 44 48 32 56 22" stroke="#18261e" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.55"/>
+    <rect x="40" y="58" width="4" height="16" rx="2" fill="#cfe8c9"/>
+    <path d="M60 30 a12 12 0 0 1 0 20" stroke="#7CC576" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>
+  <h1>Stop guessing.<br><span class="g">Start growing.</span></h1>
+  <p>Root-It is a low-cost soil probe that reads moisture, temperature, and nutrients, then tells you in plain English exactly what your plants need — no soil-science degree required.</p>
+  <div class="btns">
+    <a class="btn" href="#how">See how it works</a>
+    <a class="btn ghost" href="#models">Compare models</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section id="problem">
+    <h2>Most plants die from guessing</h2>
+    <p class="lead">Overwatering is the number-one killer of houseplants and garden beds. Store-bought soil meters give a vague "moist / dry" needle with no context and no advice. Lab soil tests are accurate but slow and expensive. There's nothing in between for a normal grower.</p>
+    <div class="cols">
+      <div class="card"><div class="stat">#1</div><h3>Overwatering</h3><p>The most common reason houseplants die — and the easiest to prevent with real data.</p></div>
+      <div class="card"><div class="stat">$0</div><h3>Useless meters</h3><p>Cheap analog meters read a needle, not a number, and never tell you what to actually do.</p></div>
+      <div class="card"><div class="stat">$59</div><h3>Root-It starts at</h3><p>A ready-to-use connected probe plus a dashboard that turns readings into clear actions.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How Root-It works</h2>
+    <p class="lead">A sensor probe reads your soil every few seconds and sends it to a dashboard that compares your numbers against university agronomy data for the exact plant you're growing.</p>
+    <div class="cols">
+      <div class="card"><div class="n">1</div><h3>Sense</h3><p>An ESP32 microcontroller reads soil moisture, temperature, and (optionally) N-P-K, pH, and EC.</p></div>
+      <div class="card"><div class="n">2</div><h3>Translate</h3><p>Readings are calibrated and compared to target ranges for your plant, drawn from extension-service research.</p></div>
+      <div class="card"><div class="n">3</div><h3>Advise</h3><p>The dashboard says "water now," "too wet," "soil's cold," or "nutrients look low" — in plain language.</p></div>
+      <div class="card"><div class="n">4</div><h3>Learn</h3><p>Watch trends over time and understand what your plants actually respond to.</p></div>
+    </div>
+  </section>
+
+  <section id="models">
+    <h2>Pick your Root-It</h2>
+    <p class="lead">Every Root-It arrives ready to work: charge it, push it into the soil, open the dashboard. No assembly, no setup beyond WiFi. Choose the level of insight you need.</p>
+    <div class="cols">
+      <div class="card">
+        <div class="stat">$59</div>
+        <h3>Root-It Core</h3>
+        <p>Soil moisture + soil temperature, USB powered, full dashboard with plant profiles and plain-English advice.</p>
+        <ul class="check">
+          <li>Calibrated moisture (VWC) readings</li>
+          <li>Root-zone temperature</li>
+          <li>Live dashboard on any phone or laptop</li>
+        </ul>
+        <p style="margin-top:10px;color:var(--muted)">For houseplants, starter gardens, and anyone tired of guessing when to water.</p>
+      </div>
+      <div class="card" style="border-color:var(--green)">
+        <div class="stat">$149</div>
+        <h3>Root-It Pro</h3>
+        <p>Everything in Core, plus the full soil picture and a build that lives outside year-round.</p>
+        <ul class="check">
+          <li>N-P-K nutrient trends, pH, and salinity (EC)</li>
+          <li>Rechargeable battery + weatherproof housing</li>
+          <li>Onboard display for at-a-glance readings</li>
+        </ul>
+        <p style="margin-top:10px;color:var(--muted)">For serious gardeners, greenhouses, and small farms that want the whole story.</p>
+      </div>
+    </div>
+    <div class="honest" style="margin-top:18px"><b>Growing something unusual?</b> Custom configurations are available for an added charge — extended probes for deep beds, multi-zone sensing, or spec upgrades matched to what you're trying to grow. <a href="mailto:nulieshaan@gmail.com">Tell us what you're growing</a> and we'll spec it.</div>
+  </section>
+
+  <section id="science">
+    <h2>Honest about the science</h2>
+    <p class="lead">Root-It is built to be trustworthy, which means being upfront about what cheap sensors can and can't do.</p>
+    <div class="cols">
+      <div class="card"><h3>What we trust</h3><p>Moisture (once calibrated), temperature, and pH are reliable enough to drive real watering and care decisions.</p></div>
+      <div class="card"><h3>What we flag</h3><p>Low-cost N-P-K probes estimate nutrients from electrical conductivity. Peer-reviewed testing shows these are rough indices, not lab values — so Root-It reports them as trends only.</p></div>
+      <div class="card"><h3>What we recommend</h3><p>For real fertilizer decisions, Root-It points you to a mailed-in extension soil test. The probe is for day-to-day guidance, not lab-grade chemistry.</p></div>
+    </div>
+    <div class="honest"><b>Sources:</b> Target ranges are adapted from Oklahoma State, Iowa State, UConn, UC ANR, and Oregon State extension publications. Sensor accuracy claims are based on peer-reviewed studies in <i>Sensors</i> (2022, 2025).</div>
+  </section>
+
+  <section id="about">
+    <div class="split">
+      <div>
+        <h2>About</h2>
+        <p class="lead">Root-It started as a high school project by Eshaan Nuli, a student in Sacramento, California, who wanted to make good soil data available to normal growers — not just labs and big farms. It's an ongoing build: prototype, test, improve, repeat.</p>
+        <p style="color:var(--muted)">Reach out: <a href="mailto:nulieshaan@gmail.com">contact</a></p>
+      </div>
+      <div class="panelbox">
+        <h3 style="margin-bottom:12px">Roadmap</h3>
+        <ul class="check">
+          <li>Working prototype and calibration study</li>
+          <li>Science fair entry (Sacramento Regional STEM Fair)</li>
+          <li>Field testing across different soils and plants</li>
+          <li>Solar power and long-range wireless</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  Root-It &middot; Soil intelligence for everyone &middot; Built by Eshaan Nuli, Sacramento CA<br>
+  This is a student project. Sensor guidance is informational and not a substitute for a professional soil test.
+</footer>
+
+</body>
+</html>
